@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="contenedor">
+       <div class="op">
+         <nav>
+            <ul class="opciones">
+                <li class="metas">metas</li>
+                <li class="reflexion">reflexión</li>
+                <li class="testhab">test habilidades</li>
+                <li class="temperamento">Temperamento</li>
+                <li class="testintapt">test int y apt</li>
+                <li class="testpers">test personalidad</li>
+                <li class="testval">test valores</li>
+                <li class="conclusion">conclusión</li>
+            </ul>
+         </nav>
+
+       </div>
+     
+    <div class="textos">
+        <p class="texto metas activo">Mis principales metas a corto plazo es conseguir la excelencia academica al final de la prepa
+          pero tambien quiero acabar la prepa ya siendo un buen programador con lo basico para hacer un programa o sistema. <br><br>
+          Y como mis metas a largo plazo quiero convertirme en un gran programador en varios campos de la programacion y tener un buen trabajo en el campo de mi eleccion
+          <img src="https://cdn.prod.website-files.com/5f5a53e153805db840dae2db/67a38f516f517f6ae7dc24cb_Captura%20de%20pantalla%202025-02-05%20171808.png" alt="programacion" width="30%"> 
+        </p>
+
+
+        <p class="texto reflexion">¿Por qué quiero estudiar una carrera? pues quiero estudiar una carrera para poderme mantener en un futuro
+          y poderme dar algunos gustos ademas si hablamos de que carrera pues elegiría programación porque es lo que me gusta y disfruto y que mejor
+          que ganar ingresos haciendo los que uno disfruta mas
+          <img src="https://pbs.twimg.com/media/EcWJQ7oWkAIeNRb.jpg"  alt="dinero pato lucas" width="30%">
+        </p>
+
+
+        <p class="texto testhab">Mis resultados fueron realista, emprendedor y social en mi principal sali que podia estudiar una ingenieria
+          que pues es lo que quiero estudiar programacion este test si me parecio que estaba mas acorde a mis gustos y lo que quiero 
+          <br><img src="img/hab.jpg"   alt="habilidades toxicas inhumanas" width="30%">
+
+        </p>
+
+
+        <p class="texto temperamento">Mi personalidad es flematico<br>
+          fortalezas: controlo bien mis emociones pues desde pequeño he llegado a resultar explosivo, otra fortaleza puede ser que soy alguien con buena capacidad de escucha y de dar consejos a quien lo necesita
+          <br>debilidades: tiendo a ser muy flojo y a career de entusiasmo a la hora de hacer las cosas
+          <br>pautas para auto educarme: para que deje mi flojera me deberia empezar a auto recompensar para motivarme asi como a los perros y luego decirme "good boy" otra podria ser practicar mis decisiones rapidas en el guarzon con arturo porque no manches mugre gente apenas y dejan reaccionar y ya estoy muerto
+          <img src="https://www.icegif.com/wp-content/uploads/2022/03/icegif-1288.gif"   alt="guarzon clip epico" width="30%">
+        </p>
+
+
+        <p class="texto testintapt">en este test llegue a la conclusion de que soy bueno para las matematicas y lo relacionado pero la verdad no soy muy fanatico de hacer esto la verdad me mostraron mis resultados de este pero no estoy deacuerdo porque lo que quiero dedicarme no esta en lo que en este test me salio<br>
+          <img src="img/aptitudes.jpg"   alt="aptitudes" width="30%" height="300px">
+          <img src="img/inetereses.jpg"   alt="intereses" width="30%" height="300px">
+
+        </p>
+        <p class="texto testpers">en mi personalidad resulte serenergico y social pero me intereso genuinamente en los sentimientos de otros, tambien temgp un buen sentido para evitar peligros y no soy alguien que sueñe mucho despierto y obviamente soy bastante estable emocionalmente.
+          <br><img src="img/per.jpg" alt="personalidad" width="40%" >
+
+        </p>
+          <p class="texto testval">en mi test de valores sali en mi opinion bastante balanceado me parece oyes varios de mis puntos salieron similares en valores nomas que pues el mas bajo fue ser religioso pero en todo lo demas sali bastante alto sobretodo en economico, teorico y estetico
+          <br><img src="img/val.png" alt="valores" width="90%" height="250px" >
+
+        </p>
+
+
+        <p class="texto conclusion">Con estos trabajos pude talvez conocerme mejor en algunos aspectos que no conocia realmente no estoy de acuerdo en algunos pero en otros si me resulto interesante
+        y si me fue util conocer estas caracteristicas para poder profundizar mas en quien soy como persona <br>
+        <img src="https://pbs.twimg.com/media/Fv2XDDfWcAEqcM2.png"   alt="intereses" width="30%" >
+
+        </p>
+    </div>
+
+    </div>
+    
+</body>
+</html>
+<script>
+const opciones = document.querySelectorAll('.opciones li');
+const textos = document.querySelectorAll('.texto');
+
+opciones.forEach(op => {
+  op.addEventListener('click', () => {
+ 
+    opciones.forEach(li => li.classList.remove('activo'));
+    textos.forEach(p => p.classList.remove('activo'));
+
+    op.classList.add('activo');
+    document.querySelector(`.texto.${op.classList[0]}`).classList.add('activo');
+  });
+});
+</script>
